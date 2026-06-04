@@ -10,7 +10,7 @@ A modern and responsive **Coming Soon / Launching Soon** landing page built usin
 
 ## 🌐 Live Demo
 
-🔗 Live Website: https://your-live-link-here.com
+🔗 Live Website: https://coming-soon-six-woad.vercel.app/
 
 
 ---
@@ -59,7 +59,7 @@ Launching-Soon-Website/
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/launching-soon-website.git
+git clone https://github.com/bs-bhaskar/coming-soon.git
 ```
 
 ### Open Project
